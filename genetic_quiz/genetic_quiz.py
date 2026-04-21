@@ -1,9 +1,5 @@
 import random
 
-print("==================================")
-print("\nGenetik Bilgi Oyununa Hoşgeldiniz.\n")
-print("==================================")
-
 genetic_questiions= {
     "DNA'nın yapısal birimi nedir?": "Nükleotid",
     "RNA'da timin yerine hangi baz bulunur?": "Urasil",
@@ -47,7 +43,6 @@ genetic_questiions= {
     "Operon modeli hangi canlılarda görülür?": "Prokaryot"
 }
 
-# Play Game 
 
 def genetic_trivia():
     question_list = list(genetic_questiions.keys())
@@ -75,24 +70,5 @@ def genetic_trivia():
     print(f"\nToplam Puan: {puan}")
     print("\n======================================\n")
 
-
-# Entering and Run again 
-
-def enter_game():
-    start= input(f"\nOynamak ister misin? (E/H): ").lower().strip()
-
-    if start != "e":
-        
-        print("\n=== Yine bekleriz! ===")
-
-    else:
-        while True:
-            genetic_trivia()
-            again= input("Tekrar Oynamak İster misin? (E/H): ").lower().strip()
-            print("\n====================================")
-            if again != "e":
-                print("===================")
-                print("Program Kapanıyor!!")
-                break
-
-enter_game()
+if __name__ == "__main__":
+    genetic_trivia() 

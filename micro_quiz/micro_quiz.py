@@ -1,6 +1,5 @@
 import random
 
-print("Welcome to Microbiology Trivia Game!!")
 questions = {
     "What is the most distinctive feature of procaryotic cells?": "there is no nuclear membran",
     "what is the core component of bacteria cell walls?": "peptidoglycan",
@@ -52,4 +51,5 @@ def microbiology_trivia_game():
     
     print(f"Game over! Final score is: {score}/{total_question}")
 
-microbiology_trivia_game()
+if __name__ == "__main__":
+    microbiology_trivia_game()    

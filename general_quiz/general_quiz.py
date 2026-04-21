@@ -1,31 +1,5 @@
 import random
 
-print("=======================================\n")
-print("Welcome to General Knowledge Trivia Game")
-print("\n=======================================\n")
-
-
-# ENTERİNG THE GAME--- I add again loop at the end 
-
-# def game_start():
-#        
-#        game_enter = input(f"Do you want to play? (yes/no): ")
-#        print("\n===============================\n")
-#
-#        if game_enter.lower() == "yes":
-#            return True
-#        
-#        elif game_enter.lower() == "no":
-#           print("Come Again!!")
-#           return False
-#        
-#        else:
-#           print("Please type only yes or no.")
-#
-
-
-# PLAYİNG GAME ###
-
 questions={
     "Osmanli Devleti'nin kurucusu kimdir?": "osman gazi",
     "Türkiye'nin en uzun nehri hangisidir?": "kızılırmak",
@@ -55,7 +29,7 @@ questions={
     "Türkiye’de en fazla tarım çeşitliliği hangi bölgede görülür?": "akdeniz"
 }
 
-def play_game():
+def general_trivia():
     question_list = list(questions.keys())
     total_question =10
     score=0
@@ -76,25 +50,5 @@ def play_game():
     print(f"\nOyun sonu skorunuz: {score}/{total_question}\n")    
     print("\n==========================")
 
-# Entering Game #
-
-start = input("   Do you want to play? (yes/no): ").lower().strip()
-print("\n=======================================\n")
-
-if start != "yes":
-    print("               Come Again!             ")
-    print("\n=======================================\n")
-
-else:
-    
-    while True:
-        
-        play_game()
-        again = input("\n Play again? (yes/no): ").lower().strip()
-
-        if again != "yes":
-            print("\n==========================")
-            print("\n   Thanks For Playing!\n")
-            print("==========================")
-            break
-
+if __name__ == "__main__":
+    general_trivia() 
